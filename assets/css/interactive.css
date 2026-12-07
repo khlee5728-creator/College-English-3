@@ -1756,6 +1756,10 @@ h3 { font-weight: var(--fw-semibold); }
   margin-bottom: 0.1rem;
 }
 .korean-note strong { color: var(--color-text); }
+/* bulleted notes: compact list inside a note */
+.korean-note .note-list { margin: 0.2rem 0 0; padding-left: 1.2em; }
+.korean-note .note-list li { margin: 0; }
+.korean-note .note-list--2col { display: grid; grid-template-columns: max-content max-content; column-gap: 3rem; }
 /* title & section slides: the note is a subtitle, not an aside */
 .slide--title .korean-note, .slide--section .korean-note {
   border: 0; padding: 0; text-align: center; margin: var(--space-sm) auto var(--space-md);
